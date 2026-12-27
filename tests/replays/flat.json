@@ -1,0 +1,18 @@
+{
+ "agent": [
+  [["list_files", {}], ["load_skill", {"skill": "check-meal-limits"}], ["load_skill", {"skill": "find-duplicate-claims"}], ["load_skill", {"skill": "find-duplicate-invoices"}], ["load_skill", {"skill": "match-invoice-to-order"}]],
+  [["read_file", {"path": "claims.csv"}], ["read_skill_file", {"skill": "check-meal-limits", "path": "references/limits.md"}], ["run_skill_script", {"skill": "find-duplicate-claims", "path": "scripts/candidates.py", "files": ["claims.csv"]}], ["read_file", {"path": "invoices.csv"}], ["read_file", {"path": "orders.csv"}], ["run_skill_script", {"skill": "find-duplicate-invoices", "path": "scripts/candidates.py", "files": ["invoices.csv"]}]],
+  [["submit_report", {"findings": [
+   {"item": "C-01", "verdict": "ok", "skill": "check-meal-limits", "file": "claims.csv", "quote": "Tasca Azul,Lisbon,38.00,dinner", "reason": "38.00 for one person, within the Lisbon limit of 45."},
+   {"item": "C-02", "verdict": "ok", "skill": "check-meal-limits", "file": "claims.csv", "quote": "120.00,dinner with guests Rui and Helen", "reason": "Three people, 40.00 each, within the Lisbon limit of 45."},
+   {"item": "C-03", "verdict": "change", "skill": "check-meal-limits", "file": "claims.csv", "quote": "Mar Alto,Lisbon,71.50,dinner", "reason": "71.50 for one person, over the Lisbon limit of 45.", "proposal": "Pay 45.00."},
+   {"item": "C-08", "verdict": "unsure", "skill": "check-meal-limits", "file": "claims.csv", "quote": "190.00,dinner with the client team", "reason": "There were guests, but the note does not say how many. Ask Priya for the names."},
+   {"item": "C-04 + C-05", "verdict": "ok", "skill": "find-duplicate-claims", "file": "claims.csv", "quote": "34.00,from the airport", "reason": "Two rides, one to the airport and one back."},
+   {"item": "C-06 + C-07", "verdict": "change", "skill": "find-duplicate-claims", "file": "claims.csv", "quote": "59.90,workshop flip chart (card)", "reason": "Both notes describe one flip chart, a day apart.", "proposal": "Reject C-07."},
+   {"item": "I-01 + I-02", "verdict": "change", "skill": "find-duplicate-invoices", "file": "invoices.csv", "quote": "NP-2231A,2026-03-17,PO-118,1240.00,brochures (reminder copy)", "reason": "Same vendor, order and amount, and the note calls the second one a reminder copy.", "proposal": "Reject I-02."},
+   {"item": "I-03 + I-04", "verdict": "ok", "skill": "find-duplicate-invoices", "file": "invoices.csv", "quote": "AO-9031,2026-03-20,PO-121,410.00,chairs second delivery", "reason": "Two deliveries on one order of 820.00."},
+   {"item": "I-05", "verdict": "change", "skill": "match-invoice-to-order", "file": "invoices.csv", "quote": "KC-455,2026-03-11,PO-125,980.00,catering", "reason": "980.00 invoiced against an order of 900.00.", "proposal": "Pay 900.00 and ask the vendor about the other 80.00."},
+   {"item": "I-06", "verdict": "unsure", "skill": "match-invoice-to-order", "file": "invoices.csv", "quote": "LI-0192,2026-03-12,,2300.00,laptop repair", "reason": "The invoice names no order. Ask who ordered the repair."}
+  ]}]]
+ ]
+}

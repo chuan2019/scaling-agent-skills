@@ -1,0 +1,30 @@
+{"task": "Was the dinner in Zurich more than we allow per person?", "skill": "check-meal-limits"}
+{"task": "Did anyone hand in the same taxi receipt twice this month?", "skill": "find-duplicate-claims"}
+{"task": "Does the distance Jonas put down for his drive to the customer look right?", "skill": "check-mileage-claims"}
+{"task": "Were the three nights in Vienna within what we pay per night?", "skill": "check-hotel-rates"}
+{"task": "Some receipts in this report look older than the trip. Can you check?", "skill": "check-receipt-dates"}
+{"task": "Have we been billed twice by the print shop?", "skill": "find-duplicate-invoices"}
+{"task": "Is the catering bill higher than what we ordered?", "skill": "match-invoice-to-order"}
+{"task": "Is this supplier asking for the money sooner than we agreed?", "skill": "check-payment-terms"}
+{"task": "The account number on this bill is new. Is that a problem?", "skill": "check-vendor-bank-changes"}
+{"task": "Is the VAT on these supplier bills worked out correctly?", "skill": "check-invoice-tax"}
+{"task": "Do the notes for 2.4.0 promise more than what was merged?", "skill": "review-release-notes"}
+{"task": "We removed an endpoint. Should this be 2.4.0 or 3.0.0?", "skill": "check-version-numbers"}
+{"task": "Do the upgrade steps cover everything that breaks in this version?", "skill": "review-migration-guide"}
+{"task": "Did we warn users before dropping the export endpoint?", "skill": "check-deprecation-notices"}
+{"task": "If the deployment fails, can every step be reversed?", "skill": "review-rollback-plan"}
+{"task": "Which agreements roll over next quarter unless we cancel?", "skill": "check-renewal-dates"}
+{"task": "Is the limit on damages in this draft too low for us?", "skill": "check-liability-caps"}
+{"task": "Have both sides signed all of these agreements?", "skill": "find-missing-signatures"}
+{"task": "How long in advance must we say that we want out of this agreement?", "skill": "check-termination-notice"}
+{"task": "This supplier will process customer records. Does the agreement cover that properly?", "skill": "check-data-clauses"}
+{"task": "One customer wrote in three times about the same outage. What belongs together?", "skill": "find-duplicate-tickets"}
+{"task": "How many customers waited longer for a first answer than we promise?", "skill": "check-response-times"}
+{"task": "Should this outage report have gone to the engineer on call?", "skill": "check-escalation-rules"}
+{"task": "A customer wants their money back after 45 days. Is that allowed?", "skill": "review-refund-requests"}
+{"task": "Do the cases closed last week say what was wrong and how it was fixed?", "skill": "check-closing-notes"}
+{"task": "Someone approved their own request for database permissions. Are there more like that?", "skill": "review-access-requests"}
+{"task": "Which logins have not been used since the autumn?", "skill": "find-dormant-accounts"}
+{"task": "Who has administrator rights with no end date?", "skill": "check-admin-grants"}
+{"task": "Is the login of the team mailbox used by several people?", "skill": "find-shared-accounts"}
+{"task": "Two people left in March. Can they still sign in anywhere?", "skill": "review-leaver-access"}

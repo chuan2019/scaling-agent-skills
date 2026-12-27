@@ -1,0 +1,9 @@
+id,employee,date,category,merchant,city,amount,note
+C-01,Marta,2026-03-02,meals,Tasca Azul,Lisbon,38.00,dinner
+C-02,Marta,2026-03-03,meals,Casa do Rio,Lisbon,120.00,dinner with guests Rui and Helen
+C-03,Marta,2026-03-04,meals,Mar Alto,Lisbon,71.50,dinner
+C-04,Jonas,2026-03-02,transport,City Cabs,Vienna,34.00,to the airport
+C-05,Jonas,2026-03-04,transport,City Cabs,Vienna,34.00,from the airport
+C-06,Jonas,2026-03-04,supplies,Papier Nord,Vienna,59.90,flip chart for the workshop
+C-07,Jonas,2026-03-05,supplies,Papier Nord,Vienna,59.90,workshop flip chart (card)
+C-08,Priya,2026-03-05,meals,Seeblick,Zurich,190.00,dinner with the client team
