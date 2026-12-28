@@ -1,6 +1,8 @@
 # Scaling a skill library
 
-The code for the article in [`blog-post.md`](blog-post.md). It continues the review agent of the previous post:
+The code for the article
+[Scaling a Skill Library](https://chuan2019.github.io/posts/scaling-a-skill-library/). It continues the review agent of the
+[previous post](https://chuan2019.github.io/posts/build-skills-not-specialized-agents/):
 the library now has 30 skills in six groups, and the agent can run in three layouts.
 
 | `--mode` | Layout |
